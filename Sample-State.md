@@ -1,0 +1,1 @@
+state should be an object which contains entities => user objects and event object.
