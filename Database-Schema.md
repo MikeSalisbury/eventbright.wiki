@@ -24,6 +24,7 @@
 |`description`           |string        |not null                      |
 |`category`              |string        |not null                      |
 |`event_type`            |string        |not null                      |
+|`privacy`               |string        |not null                      |
 |`event_topic`           |string        |not null                      |
 |`created_at`            |datetime      |not null                      |
 |`updated_at`            |datetime      |not null                      |
