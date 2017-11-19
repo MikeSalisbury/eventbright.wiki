@@ -1,9 +1,8 @@
-`{
-  entities: {
-    users: {
-      1: {
-        id: 1,
-        username: "mike",
+{ entities: {
+  users: {
+    1: {
+      id: 1,
+      username: "mike",
         password_digest: "10s0ldofson1un2nks-jsnfjssfs/"
         session_token: "0909is90fis0910-190sfsz.ffs1e"
         email: "mike@gmail.com"
