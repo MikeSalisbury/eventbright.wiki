@@ -26,7 +26,7 @@
 
 ### `registrations`
 * `POST /api/registrations` => register for event
-* `DELETE /api/registrations/:id => unregister from event
+* `DELETE /api/registrations/:id` => unregister from event
 
 ## Frontend Routes
 * `/login` => login page
