@@ -26,3 +26,10 @@ signup
 
 ![signup](https://github.com/MikeSalisbury/eventbright/blob/master/wireframes/eventbright_signup.png)
 
+user profile
+
+![user profile](https://raw.githubusercontent.com/MikeSalisbury/eventbright/master/wireframes/user_profile.png)
+
+edit profile
+
+![edit profile](https://raw.githubusercontent.com/MikeSalisbury/eventbright/master/wireframes/edit_profile.png)
