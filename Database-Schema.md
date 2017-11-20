@@ -10,6 +10,7 @@
 |`email`          |string        |not null, unique          |
 |`first_name`     |string        |not null                  |
 |`last_name`      |string        |not null                  |
+|`profile_img_url`|string        |not null                  |
 |`created at`     |datetime      |not null                  |
 |`updated at`     |datetime      |not null                  |
 
