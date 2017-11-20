@@ -53,8 +53,10 @@ entities: {
       bookmarks: [1]
       tickets: [1]
     }
-  }
-
+  },
+   ui: {
+    loading: true/false
+  },
   errors: {
     login: ["Username already taken"],
     eventForm: ["Location must be provided"]
