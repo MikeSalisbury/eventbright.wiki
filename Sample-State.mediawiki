@@ -1,3 +1,5 @@
+Sample State for each potential slice of state.
+
 { 
 entities: {
   users: {
