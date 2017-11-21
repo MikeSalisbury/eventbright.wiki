@@ -26,9 +26,9 @@
 |`img_url`               |string        |not null                      |
 |`description`           |string        |not null                      |
 |`category`              |string        |not null                      |
-|`event_type`            |string        |not null                      |
-|`privacy`               |string        |not null                      |
-|`event_topic`           |string        |not null                      |
+|`event_type`            |string        |                              |
+|`privacy`               |string        |not null, default: 'public'   |
+|`event_topic`           |string        |                              |
 |`created_at`            |datetime      |not null                      |
 |`updated_at`            |datetime      |not null                      |
 * `organizer_id` references `user`
