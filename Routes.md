@@ -14,10 +14,10 @@
 
 ### `events`
 * `GET /api/events` => returns all relevant event information
-* `GET /api/events/:id => returns event
+* `GET /api/events/:id` => returns event
 * `POST /api/events` => creates event
 * `PATCH /api/events/:id` => updates event
-* `DELETE /api/events/:id => deletes event
+* `DELETE /api/events/:id` => deletes event
 
 ### `bookmarks`
 * `POST /api/bookmarks` => bookmarks events
