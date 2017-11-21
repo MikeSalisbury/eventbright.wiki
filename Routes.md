@@ -7,6 +7,7 @@
 ### `users`
 * `GET /api/users` => returns user information
 * `POST /api/users` => new user signup
+* `PATCH /api/users/:id/edit` => update user
 
 ### `session`
 * `POST /api/session` => log in
